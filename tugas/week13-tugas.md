@@ -10,9 +10,8 @@
 
 | Komponen | Keterangan |
 | :--- | :--- |
-| **Nama / NIM** | Haffi Saifulloh / 20240140181 (Koordinator & Anggota 1) |
 | **Kelompok** | Kelompok 3 — Pengembangan Aplikasi Web (TI-501) |
-| **Repository Project** | `PAW-Project-Medi-Chat` (lanjutan dari `https://github.com/Kakonoomoide/PAW-ANTARA-WEEK10`) |
+| **Repository Project** | `PAW-Project-Medi-Chat` |
 | **Tanggal Pengujian** | 14 Desember 2026 |
 | **Provider & Model AI** | Google Gemini API (`gemini-3.5-flash-lite`) |
 | **Konteks Data Aplikasi** | Database PostgreSQL (`medichat`): tabel `jadwal`, `biaya`, `prosedur`, dan `pengumuman` |
